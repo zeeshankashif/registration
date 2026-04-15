@@ -1,0 +1,112 @@
+/* General Page Layout */
+.page-wrapper {
+  background: #f0f2f5;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+}
+
+.main-container {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 800px;
+  padding: 20px;
+}
+
+/* Input Card Styling */
+.input-card {
+  flex: 1;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  position: relative;
+}
+
+.title {
+  margin-top: 0;
+  color: #1a202c;
+  font-size: 1.5rem;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-weight: bold;
+  font-size: 0.75rem;
+  color: #718096;
+  margin-bottom: 8px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 1rem;
+  box-sizing: border-box; /* Crucial for preventing overflow */
+  transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+.accent-bar {
+  width: 400px;
+  height: 8px;
+  background: #6fff00;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* Display Card Styling (Top Right Effect) */
+.display-card {
+  width: 250px;
+  background: #1a202c;
+  color: white;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  background: #6fff00;
+  border-radius: 50%;
+  margin-top: 5px;
+  box-shadow: 0 0 10px #48bb78;
+}
+
+.badge {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  background: rgba(255,255,255,0.1);
+  padding: 2px 8px;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+.display-content h3 {
+  margin: 10px 0 5px 0;
+  font-size: 1.2rem;
+}
+
+.display-content p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #a0aec0;
+}
